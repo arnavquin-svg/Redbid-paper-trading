@@ -28,7 +28,7 @@ export default function AuthForm({ mode }) {
     <div className="auth-wrap">
       <div className="auth-card">
         <Link href="/" className="logo" style={{ justifyContent: 'center', marginBottom: 24 }}>
-          <span className="logo-mark">▲</span> Bullpen <span className="paper">PAPER</span>
+          <span className="logo-mark">R</span> Redmark <span className="paper">PAPER</span>
         </Link>
         <div className="card" style={{ padding: 28 }}>
           <h1 className="page-title" style={{ fontSize: 22 }}>{signup ? 'Create your paper account' : 'Welcome back'}</h1>

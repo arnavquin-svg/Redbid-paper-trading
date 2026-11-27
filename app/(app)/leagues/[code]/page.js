@@ -43,7 +43,7 @@ export default function LeaguePage() {
 
   const share = async () => {
     const url = `${window.location.origin}/leagues/${code}`;
-    const text = `Join my Bullpen paper-trading league "${data.league.name}". Code ${code}: ${url}`;
+    const text = `Join my Redmark paper-trading league "${data.league.name}". Code ${code}: ${url}`;
     try {
       if (navigator.share) await navigator.share({ text });
       else {

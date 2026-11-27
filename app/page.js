@@ -1,16 +1,16 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Bullpen · Paper trading for Indian & US stocks, with real charges, an AI coach and leagues',
+  title: 'Redmark · Paper trading for Indian & US stocks, with real charges, an AI coach and leagues',
   description: 'Practise investing in NSE, BSE and US stocks with ₹10 lakh and $10,000 of virtual money. Real charges and tax P&L, an AI trade coach and leagues with friends.',
 };
 
 const FAQ = [
-  ['Is any real money involved?', 'No. Bullpen is a paper-trading simulator. Every balance and trade is virtual, and there are no deposits, entry fees or prizes.'],
+  ['Is any real money involved?', 'No. Redmark is a paper-trading simulator. Every balance and trade is virtual, and there are no deposits, entry fees or prizes.'],
   ['Where do the prices come from?', 'Live prices from public market data for NSE, BSE, NYSE and NASDAQ. Data may be delayed by up to 15 minutes, which is fine for learning.'],
   ['How realistic are the charges?', 'Every trade pays the charges a typical zero-brokerage Indian broker would pass on: STT, exchange fees, SEBI fee, GST, stamp duty and DP charges. US trades pay brokerage, GST and US regulatory fees.'],
   ['Is the tax report accurate?', 'It follows the current rules for listed Indian shares and foreign shares: STCG, LTCG, the ₹1.25 lakh exemption, holding periods, FIFO matching and loss set-off. It is an educational estimate, not tax advice.'],
-  ['What does the AI coach see?', 'Only your own trades and the notes you write in your journal on Bullpen. It explains patterns in your behaviour. It never tells you which stock to buy.'],
+  ['What does the AI coach see?', 'Only your own trades and the notes you write in your journal on Redmark. It explains patterns in your behaviour. It never tells you which stock to buy.'],
 ];
 
 export default function Landing() {
@@ -18,7 +18,7 @@ export default function Landing() {
     <div className="shell">
       <nav className="nav">
         <div className="container nav-in">
-          <Link href="/" className="logo"><span className="logo-mark">▲</span> Bullpen <span className="paper">PAPER</span></Link>
+          <Link href="/" className="logo"><span className="logo-mark">R</span> Redmark <span className="paper">PAPER</span></Link>
           <div className="nav-right">
             <Link href="/login" className="btn ghost">Log in</Link>
             <Link href="/signup" className="btn primary">Start free</Link>
@@ -30,7 +30,7 @@ export default function Landing() {
         <section className="hero">
           <span className="eyebrow"><i /> Live NSE, BSE &amp; US prices · ₹0 real money</span>
           <h1>Practise investing like it's real.<br /><span className="grad">Without risking a rupee.</span></h1>
-          <p>Trade Indian and US stocks with ₹10 lakh and $10,000 of virtual money. Bullpen charges you real fees, shows your real tax, coaches you with AI and lets you compete with friends.</p>
+          <p>Trade Indian and US stocks with ₹10 lakh and $10,000 of virtual money. Redmark charges you real fees, shows your real tax, coaches you with AI and lets you compete with friends.</p>
           <div className="hero-cta">
             <Link href="/signup" className="btn primary">Create free account</Link>
             <Link href="/login" className="btn">Log in</Link>
@@ -66,16 +66,16 @@ export default function Landing() {
 
         <section className="section">
           <div className="section-h">
-            <div className="kicker">What makes Bullpen different</div>
+            <div className="kicker">What makes Redmark different</div>
             <h2>Most simulators make trading look easier than it is.</h2>
-            <p>Free trades, no taxes, no feedback. Bullpen shows you what real investing costs and what your habits are doing to your returns.</p>
+            <p>Free trades, no taxes, no feedback. Redmark shows you what real investing costs and what your habits are doing to your returns.</p>
           </div>
 
           <div className="feature-big">
             <div>
               <div className="kicker">Real charges &amp; tax P&amp;L</div>
               <h3>See what you'd actually take home.</h3>
-              <p>Every order shows its full charges and your break-even price before you buy. At the end of the year, Bullpen works out your capital gains and estimated tax the way India's tax rules do.</p>
+              <p>Every order shows its full charges and your break-even price before you buy. At the end of the year, Redmark works out your capital gains and estimated tax the way India's tax rules do.</p>
               <ul>
                 <li>STT, exchange fees, SEBI fee, GST, stamp duty and DP charges</li>
                 <li>Short-term and long-term gains with FIFO lot matching</li>
@@ -102,7 +102,7 @@ export default function Landing() {
             <div>
               <div className="kicker">AI trade coach &amp; journal</div>
               <h3>Find out why you're winning or losing.</h3>
-              <p>Tag every trade with your reason and a quick note. Bullpen analyses your history and an AI coach turns the numbers into plain-English feedback on your habits.</p>
+              <p>Tag every trade with your reason and a quick note. Redmark analyses your history and an AI coach turns the numbers into plain-English feedback on your habits.</p>
               <ul>
                 <li>Win rate, average win vs loss, holding time and charges drag</li>
                 <li>Spots panic-selling, overtrading, averaging down and FOMO</li>
@@ -187,8 +187,8 @@ export default function Landing() {
 
       <footer className="foot" style={{ marginTop: 96 }}>
         <div className="container between wrap">
-          <span>Bullpen is a paper-trading simulator for learning. All balances and trades are virtual. It is not a broker, does not hold or move money, and nothing here is investment or tax advice. Market data may be delayed.</span>
-          <span>© {new Date().getFullYear()} Bullpen</span>
+          <span>Redmark is a paper-trading simulator for learning. All balances and trades are virtual. It is not a broker, does not hold or move money, and nothing here is investment or tax advice. Market data may be delayed.</span>
+          <span>© {new Date().getFullYear()} Redmark</span>
         </div>
       </footer>
     </div>
