@@ -11,7 +11,7 @@ export default function OgImage() {
     (
       <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', padding: 72, background: '#0a0a0b', color: '#fafafa', fontFamily: 'sans-serif' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 34, fontWeight: 700 }}>
-          <div style={{ width: 52, height: 52, borderRadius: 12, background: '#c1121f', color: '#ffffff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }}>R</div>
+          <div style={{ width: 52, height: 52, borderRadius: 12, background: '#fafafa', color: '#0a0a0b', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }}>R</div>
           Redmark
           <div style={{ fontSize: 18, color: '#c9a961', border: '1px solid #4a3f28', borderRadius: 6, padding: '4px 10px', marginLeft: 6 }}>PAPER</div>
         </div>
