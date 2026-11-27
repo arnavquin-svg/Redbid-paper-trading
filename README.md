@@ -1,4 +1,4 @@
-# Redmark — Paper Trading for Indian & US Stocks
+# Redbid — Paper Trading for Indian & US Stocks
 
 A paper-trading platform: trade real NSE/BSE and NYSE/NASDAQ stocks at live market prices using **virtual money** (₹10,00,000 + $10,000 per account).
 

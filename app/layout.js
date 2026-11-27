@@ -8,13 +8,13 @@ const DESCRIPTION = 'Practise investing in NSE, BSE and US stocks with ₹10 lak
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Redmark — Paper Trading for Indian & US Stocks',
+  title: 'Redbid — Paper Trading for Indian & US Stocks',
   description: DESCRIPTION,
   keywords: ['paper trading', 'stock market simulator India', 'virtual trading', 'NSE', 'BSE', 'US stocks', 'trading competition', 'capital gains tax', 'stock market for students'],
-  applicationName: 'Redmark',
+  applicationName: 'Redbid',
   alternates: { canonical: '/' },
-  openGraph: { type: 'website', siteName: 'Redmark', title: 'Redmark — Practise investing like it\'s real', description: DESCRIPTION, url: '/', locale: 'en_IN' },
-  twitter: { card: 'summary_large_image', title: 'Redmark — Practise investing like it\'s real', description: DESCRIPTION },
+  openGraph: { type: 'website', siteName: 'Redbid', title: 'Redbid — Practise investing like it\'s real', description: DESCRIPTION, url: '/', locale: 'en_IN' },
+  twitter: { card: 'summary_large_image', title: 'Redbid — Practise investing like it\'s real', description: DESCRIPTION },
   robots: { index: true, follow: true },
 };
 

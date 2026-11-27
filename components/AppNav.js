@@ -59,7 +59,7 @@ export default function AppNav({ name, email }) {
       <nav className="nav">
         <div className="container nav-in">
           <Link href="/dashboard" className="logo">
-            <LogoMark /> Redmark <span className="paper">PAPER</span>
+            <LogoMark /> Redbid <span className="paper">PAPER</span>
           </Link>
           <div className="nav-links">
             {LINKS.map(([href, label]) => (

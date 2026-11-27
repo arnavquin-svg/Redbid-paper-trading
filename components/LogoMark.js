@@ -1,4 +1,4 @@
-// Redmark logo: an "R" whose leg becomes a tick mark.
+// Redbid logo: an "R" whose leg becomes a rising tick.
 export default function LogoMark() {
   return (
     <span className="logo-mark" aria-hidden="true">

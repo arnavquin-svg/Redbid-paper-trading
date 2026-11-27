@@ -16,7 +16,7 @@ export default async function AppLayout({ children }) {
       <footer className="foot">
         <div className="container between wrap">
           <span>Paper trading account: all balances and trades are virtual. Not a broker. Market data may be delayed by up to 15 minutes.</span>
-          <span>Redmark © {new Date().getFullYear()}</span>
+          <span>Redbid © {new Date().getFullYear()}</span>
         </div>
       </footer>
     </div>
