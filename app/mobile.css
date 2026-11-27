@@ -1,0 +1,11 @@
+/* Responsive nav fixes for narrow screens */
+@media (max-width: 860px) {
+  .nav-in { gap: 10px; }
+  .nav-right { flex: 1; min-width: 0; justify-content: flex-end; }
+  .search { flex: 1; width: auto; max-width: 340px; min-width: 0; }
+}
+@media (max-width: 480px) { .logo { font-size: 0; gap: 6px; } .logo .paper { font-size: 9px; } .logo-mark { font-size: 14px; } }
+@media (max-width: 700px) { .card-h { flex-wrap: wrap; } .tabs { max-width: 100%; overflow-x: auto; } }
+/* Form text areas inherit the app's font and colour (journal notes were rendering black on dark) */
+textarea { font: inherit; color: inherit; }
+.nav-links a { white-space: nowrap; }
