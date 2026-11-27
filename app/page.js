@@ -1,3 +1,4 @@
+import LogoMark from '@/components/LogoMark';
 import Link from 'next/link';
 
 export const metadata = {
@@ -18,7 +19,7 @@ export default function Landing() {
     <div className="shell">
       <nav className="nav">
         <div className="container nav-in">
-          <Link href="/" className="logo"><span className="logo-mark">R</span> Redmark <span className="paper">PAPER</span></Link>
+          <Link href="/" className="logo"><LogoMark /> Redmark <span className="paper">PAPER</span></Link>
           <div className="nav-right">
             <Link href="/login" className="btn ghost">Log in</Link>
             <Link href="/signup" className="btn primary">Start free</Link>

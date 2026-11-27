@@ -11,7 +11,7 @@ export default function OgImage() {
     (
       <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', padding: 72, background: '#0a0a0b', color: '#fafafa', fontFamily: 'sans-serif' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 34, fontWeight: 700 }}>
-          <div style={{ width: 52, height: 52, borderRadius: 12, background: '#fafafa', color: '#0a0a0b', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 30, fontWeight: 700 }}>R</div>
+          <svg width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#ededef" /><path d="M19 47 V17 H29 a8 8 0 0 1 8 8" fill="none" stroke="#0a0a0b" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" /><path d="M19 33 H25 L32.5 42.5 L47 21" fill="none" stroke="#0a0a0b" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
           Redmark
           <div style={{ fontSize: 18, color: '#c9a961', border: '1px solid #4a3f28', borderRadius: 6, padding: '4px 10px', marginLeft: 6 }}>PAPER</div>
         </div>

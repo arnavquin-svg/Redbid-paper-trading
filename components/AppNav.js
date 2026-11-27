@@ -1,4 +1,5 @@
 'use client';
+import LogoMark from '@/components/LogoMark';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
@@ -58,7 +59,7 @@ export default function AppNav({ name, email }) {
       <nav className="nav">
         <div className="container nav-in">
           <Link href="/dashboard" className="logo">
-            <span className="logo-mark">R</span> Redmark <span className="paper">PAPER</span>
+            <LogoMark /> Redmark <span className="paper">PAPER</span>
           </Link>
           <div className="nav-links">
             {LINKS.map(([href, label]) => (
