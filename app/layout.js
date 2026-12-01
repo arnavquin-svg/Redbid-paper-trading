@@ -3,6 +3,7 @@ import './mobile.css';
 import './features.css';
 import { Toaster } from '@/components/ui';
 import { SITE_URL } from '@/lib/site';
+import { Analytics } from '@vercel/analytics/next';
 
 const DESCRIPTION = 'Practise investing in NSE, BSE and US stocks with ₹10 lakh and $10,000 of virtual money. Real charges and tax P&L, an AI trade coach and leagues with friends. Free.';
 
@@ -31,6 +32,7 @@ export default function RootLayout({ children }) {
       <body>
         {children}
         <Toaster />
+        <Analytics />
       </body>
     </html>
   );

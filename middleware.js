@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { verifyToken, COOKIE } from '@/lib/token';
 import { rateLimit, clientIp } from '@/lib/ratelimit';
 
-const PROTECTED = ['/dashboard', '/markets', '/stock', '/orders', '/watchlist', '/coach', '/leagues', '/taxes'];
+const PROTECTED = ['/dashboard', '/markets', '/stock', '/orders', '/watchlist', '/coach', '/leagues', '/taxes', '/admin'];
 const AUTH_PAGES = ['/login', '/signup'];
 const UNSAFE = new Set(['POST', 'PUT', 'PATCH', 'DELETE']);
 
@@ -51,5 +51,5 @@ export async function middleware(req) {
 }
 
 export const config = {
-  matcher: ['/', '/login', '/signup', '/dashboard/:path*', '/markets/:path*', '/stock/:path*', '/orders/:path*', '/watchlist/:path*', '/coach/:path*', '/leagues/:path*', '/taxes/:path*', '/api/:path*'],
+  matcher: ['/', '/login', '/signup', '/dashboard/:path*', '/markets/:path*', '/stock/:path*', '/orders/:path*', '/watchlist/:path*', '/coach/:path*', '/leagues/:path*', '/taxes/:path*', '/admin/:path*', '/api/:path*'],
 };
