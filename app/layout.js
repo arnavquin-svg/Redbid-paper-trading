@@ -1,6 +1,7 @@
 import './globals.css';
 import './mobile.css';
 import './features.css';
+import './motion.css';
 import { Toaster } from '@/components/ui';
 import { SITE_URL } from '@/lib/site';
 import { Analytics } from '@vercel/analytics/next';

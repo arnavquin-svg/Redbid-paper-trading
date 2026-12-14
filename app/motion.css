@@ -1,0 +1,68 @@
+/* ===== Landing page: 3D hero + scroll motion ===== */
+
+/* Hero with the WebGL candlestick field behind it */
+.hero-3d { position: relative; isolation: isolate; }
+.hero-scene { position: absolute; z-index: -1; left: 50%; top: -72px; width: 100vw; height: min(118vh, 1080px); transform: translateX(-50%); pointer-events: none; opacity: 0; transition: opacity 1.2s var(--ease); }
+.hero-scene.ready { opacity: 1; }
+.hero-scene canvas { width: 100% !important; height: 100% !important; display: block; }
+.hero-scene::after { content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(58% 44% at 50% 32%, rgba(10,10,11,.9) 0%, rgba(10,10,11,.6) 55%, rgba(10,10,11,0) 100%),
+              linear-gradient(to bottom, rgba(10,10,11,0) 60%, var(--bg) 100%); }
+
+/* Product preview: starts tilted back in 3D and flattens as you scroll to it */
+.preview-stage { perspective: 1400px; perspective-origin: 50% 0%; }
+.preview { transform-style: preserve-3d; will-change: transform; box-shadow: 0 40px 120px -40px rgba(110,155,255,.25), 0 0 0 1px rgba(255,255,255,.02); }
+.fx .preview-stage .preview {
+  transform: rotateX(calc((1 - var(--p, 1)) * 24deg)) scale(calc(.9 + var(--p, 1) * .1)) translateY(calc((1 - var(--p, 1)) * 40px))
+             rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform .25s ease-out;
+}
+
+/* Pointer tilt with a soft light following the cursor */
+[data-tilt] { position: relative; transform-style: preserve-3d; }
+.fx [data-tilt] { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .3s ease-out, border-color .3s; }
+.fx [data-tilt]::before { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(420px circle at var(--gx, 50%) var(--gy, 50%), rgba(255,255,255,.07), transparent 45%); }
+.fx [data-tilt]:hover::before { opacity: 1; }
+.fx [data-tilt]:hover { border-color: var(--border-2); }
+
+/* Feature rows: the mock card swings in from the side in 3D as the row scrolls into view */
+.feature-big { perspective: 1200px; }
+.fx .feature-big .mock { opacity: calc(.15 + var(--p, 1) * .85);
+  transform: perspective(900px) rotateY(calc((1 - var(--p, 1)) * 26deg)) translateX(calc((1 - var(--p, 1)) * -70px)) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+.fx .feature-big:nth-child(odd of .feature-big) .mock { transform: perspective(900px) rotateY(calc((1 - var(--p, 1)) * -26deg)) translateX(calc((1 - var(--p, 1)) * 70px)) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+.fx .feature-big > div:not(.mock) { opacity: calc(.2 + var(--p, 1) * .8); transform: translateY(calc((1 - var(--p, 1)) * 36px)); }
+
+/* Generic reveal */
+.fx [data-reveal] { opacity: 0; transform: translateY(26px); filter: blur(6px); transition: opacity .9s var(--ease), transform .9s var(--ease), filter .9s var(--ease); }
+.fx [data-reveal].in { opacity: 1; transform: none; filter: none; }
+.fx .card[data-reveal].in, .fx .mock[data-reveal].in { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+
+/* 3D ticker tape */
+.tape-stage { perspective: 900px; margin: 8px calc(50% - 50vw) 0; overflow: hidden; padding: 30px 0; }
+.tape { transform: rotateX(28deg) rotateZ(-3deg) scale(1.08); border-top: 1px solid var(--border-2); border-bottom: 1px solid var(--border-2); background: linear-gradient(90deg, var(--bg), var(--panel) 20%, var(--panel) 80%, var(--bg)); }
+.tape-track { display: flex; width: max-content; animation: tape 38s linear infinite; }
+.tape-run { display: flex; gap: 48px; padding: 16px 24px; font-size: 15px; font-weight: 500; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tape-run .up { color: var(--up); } .tape-run .down { color: var(--down); }
+@keyframes tape { to { transform: translateX(-50%); } }
+
+/* Stats strip */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; margin: 56px 0 0; }
+.stat { background: var(--bg); padding: 28px 22px; }
+.stat-n { font-size: clamp(24px, 3.2vw, 34px); font-weight: 600; letter-spacing: -0.03em; }
+.stat-l { color: var(--muted); font-size: 13px; margin-top: 6px; }
+
+/* Cards that glow at the edge */
+.card.glow { background: linear-gradient(var(--panel), var(--panel)) padding-box, linear-gradient(140deg, rgba(110,155,255,.35), rgba(255,255,255,.04) 40%, rgba(62,207,142,.25)) border-box; border: 1px solid transparent; }
+
+@media (max-width: 720px) {
+  .stats { grid-template-columns: 1fr 1fr; }
+  .hero-scene { height: 100vh; top: -40px; }
+  .hero-scene::after { background: linear-gradient(to bottom, rgba(10,10,11,.55) 0%, rgba(10,10,11,.88) 25%, rgba(10,10,11,.88) 70%, var(--bg) 100%); }
+  .tape-run { font-size: 13px; gap: 32px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tape-track { animation: none; }
+  .hero-scene { transition: none; }
+}
